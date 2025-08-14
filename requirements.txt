@@ -1,0 +1,39 @@
+# FastAPI and server dependencies
+fastapi>=0.108.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+python-jose[cryptography]>=3.3.0
+
+# Browser automation
+browser-use>=0.1.4
+playwright>=1.40.0
+
+# LLM clients
+openai>=1.51.0
+anthropic>=0.21.3
+
+# HTTP requests and async support
+httpx>=0.25.2
+aiofiles>=23.2.1
+requests>=2.31.0
+
+# Data validation and parsing (updated for compatibility)
+pydantic>=2.9.2
+pydantic-settings>=2.1.0
+
+# Environment variables (updated for browser-use compatibility)
+python-dotenv>=1.0.1
+
+# Date and time handling
+python-dateutil>=2.8.2
+
+# Logging
+loguru>=0.7.2
+
+# JSON handling
+orjson>=3.9.10
+
+# Development tools
+black>=23.11.0
+flake8>=6.1.0
+isort>=5.12.0 
